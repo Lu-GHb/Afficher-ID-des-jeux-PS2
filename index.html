@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Renommer ses ISO PS2 avec l'ID</title>
+  <style>
+    :root { --bg:#fafafa; --fg:#1a1a1a; --card:#fff; --border:#e2e2e2; --accent:#2563eb; --muted:#666; --code:#f0f0f0; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#111; --fg:#eee; --card:#1b1b1b; --border:#333; --accent:#60a5fa; --muted:#999; --code:#262626; }
+    }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.5 system-ui, sans-serif; }
+    main { max-width:640px; margin:0 auto; padding:32px 16px; }
+    h1 { margin:0 0 4px; font-size:1.6rem; line-height:1.25; }
+    h2 { font-size:1.1rem; margin:28px 0 10px; }
+    p.sub { color:var(--muted); margin:0 0 20px; }
+    code { background:var(--code); padding:2px 6px; border-radius:5px; font-size:.92em; overflow-wrap:anywhere; }
+    .example { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:12px 16px; margin-bottom:24px; }
+    .file { display:flex; justify-content:space-between; align-items:center; gap:12px;
+            background:var(--card); border:1px solid var(--border); border-radius:10px;
+            padding:12px 16px; margin-bottom:10px; }
+    .file small { display:block; color:var(--muted); }
+    .file a { background:var(--accent); color:#fff; text-decoration:none; padding:8px 14px;
+              border-radius:8px; white-space:nowrap; }
+    ol { padding-left:22px; margin:0; }
+    li { margin-bottom:6px; }
+    footer { color:var(--muted); font-size:14px; margin-top:28px; }
+    footer a, .more a { color:var(--accent); }
+    @media (max-width:480px) { .file { flex-direction:column; align-items:stretch; } .file a { text-align:center; } }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Renommer ses ISO PS2 avec l'ID</h1>
+  <p class="sub">Le script lit l'identifiant de chaque jeu dans son ISO et l'ajoute au nom du fichier.</p>
+
+  <div class="example"><code>Mon Jeu.iso</code> → <code>Mon Jeu [SLUS-20370].iso</code></div>
+
+  <div class="file">
+    <div>
+      <strong>Windows</strong>
+      <small>PS2-ID-dans-le-nom.bat</small>
+    </div>
+    <a href="PS2-ID-dans-le-nom.bat" download>Télécharger</a>
+  </div>
+
+  <div class="file">
+    <div>
+      <strong>macOS</strong>
+      <small>PS2-ID-dans-le-nom.command</small>
+    </div>
+    <a href="PS2-ID-dans-le-nom.command" download>Télécharger</a>
+  </div>
+
+  <h2>Comment l'utiliser</h2>
+  <ol>
+    <li>Télécharge le fichier pour ton système.</li>
+    <li>Place-le <strong>dans le dossier qui contient tes <code>.iso</code></strong>.</li>
+    <li><strong>Windows :</strong> double-clique dessus et attends le résumé.</li>
+    <li><strong>Mac :</strong> ouvre le Terminal, tape <code>bash</code> suivi d'un espace, glisse le fichier dans la fenêtre, puis appuie sur Entrée.</li>
+  </ol>
+
+  <p class="more">
+    Le script ne modifie pas le contenu des ISO, ne supprime rien et n'écrase rien : il renomme seulement.
+    Il ne fonctionne qu'avec les <code>.iso</code> PS2.
+    Si Windows ou macOS bloque le fichier, la solution est expliquée dans le
+    <a href="https://github.com/Lu-GHb/ps2-iso-id#readme">guide complet</a>.
+  </p>
+
+  <footer>
+    Windows peut afficher un avertissement au téléchargement : c'est normal pour un .bat.
+    Fais un clic droit → « Modifier » pour vérifier son contenu avant de le lancer.
+  </footer>
+</main>
+</body>
+</html>
