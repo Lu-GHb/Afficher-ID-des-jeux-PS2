@@ -6,7 +6,7 @@ Un petit script qui lit l'identifiant de chaque jeu PS2 directement dans son ISO
 Mon Jeu.iso   →   Mon Jeu [SLUS-20370].iso
 ```
 
-**Télécharger :** https://lu-ghb.github.io/ps2-iso-id/
+**Télécharger :** https://lu-ghb.github.io/Afficher-ID-des-jeux-PS2/
 
 - Pour **Windows** : un fichier `.bat`
 - Pour **macOS** : un fichier `.command`
@@ -28,7 +28,7 @@ Si un nom contient déjà un identifiant du type `[SLUS-20370]`, le fichier est 
 
 ## Windows
 
-1. Télécharge **`PS2-ID-dans-le-nom.bat`** depuis la [page de téléchargement](https://lu-ghb.github.io/ps2-iso-id/).
+1. Télécharge **`[PS2] ID dans le nom.bat`** depuis la [page de téléchargement](https://lu-ghb.github.io/Afficher-ID-des-jeux-PS2/).
 2. Place-le **dans le dossier qui contient tes `.iso`** (il ne regarde pas les sous-dossiers).
 3. Double-clique dessus et attends le résumé, puis appuie sur une touche pour fermer.
 
@@ -42,7 +42,7 @@ Ces avertissements sont normaux pour un `.bat`. Tu peux lire le contenu du scrip
 
 ## macOS
 
-1. Télécharge **`PS2-ID-dans-le-nom.command`** depuis la [page de téléchargement](https://lu-ghb.github.io/ps2-iso-id/).
+1. Télécharge **`[PS2] ID dans le nom.command`** depuis la [page de téléchargement](https://lu-ghb.github.io/Afficher-ID-des-jeux-PS2/).
 2. Place-le **dans le dossier qui contient tes `.iso`**.
 3. Ouvre l'application **Terminal**.
 4. Tape `bash` puis **un espace** (sans guillemets).
